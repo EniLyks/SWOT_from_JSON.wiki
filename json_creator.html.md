@@ -9,3 +9,5 @@
   		function mainMenu(){
  			href_goMainMenu.click(); // активирование скрытой ссылки, которая переносит пользователя на страницу index.html
  		}
+
+[Ссылка на html-код](https://github.com/EniLyks/SWOT_from_JSON/blob/master/json_creator.html)
