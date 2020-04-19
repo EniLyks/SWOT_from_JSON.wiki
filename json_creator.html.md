@@ -6,3 +6,5 @@
 * Кнопка "Вернуться на главную". Не имеет Id. Переносит пользователя на страницу index.html.
 
 [Ссылка на html-код](https://github.com/EniLyks/SWOT_from_JSON/blob/master/json_creator.html)
+
+[Ссылка на страницу в интернете](https://enilyks.github.io/SWOT_from_JSON/json_creator.html)
