@@ -6,3 +6,5 @@
 * Кнопка "Создать свой файл JSON для SWOT". **Id - goTo_json_creator_button**. При нажатии вызывает скрипт, который переносит пользователя на страницу с формой для создания файла Json с нужной структурой.
 
 [Html-код страницы](https://github.com/EniLyks/SWOT_from_JSON/blob/master/index.html)
+
+[Ссылка на страницу в интернете](https://enilyks.github.io/SWOT_from_JSON/)
