@@ -1,4 +1,5 @@
-### Открытие страниц/загрузка файлов
+## Открытие страниц/загрузка файлов
+### function showFileInput()
 Код для открытия окна для загрузки уже существующего файла с рабочей станции пользователя и последующей его обработки на данной странице:
 
         function showFileInput() {
@@ -6,6 +7,7 @@
             fileInput.click();
         }
 
+### function loadTestFile()
 Переход на [страницу загрузки](https://yadi.sk/d/VVA62Siwy2ziCg) тестового файла [test.json](https://github.com/EniLyks/SWOT_from_JSON/wiki/Описание-структуры-на-примере-файла-test.json):	
 
 	function loadTestFile(){
@@ -13,6 +15,7 @@
 		loadFile.click();
 	}
 
+### function goTo_json_creator()
 Переход на [страницу создания](https://enilyks.github.io/SWOT_from_JSON/json_creator.html) собственного json-файла с нужной структурой:
 		
 	function goTo_json_creator() {
@@ -20,10 +23,12 @@
 		loadFile.click();
 	}
 
-### Алгоритмы
+## Алгоритмы
+### function checkCorrect(json)
 Проверка загруженного файла на верность структуры. Возвращает true, если структура верна, иначе false.
+* _json - заранее приведённый объект_
 
-    function checkCorrect(json) {
+        function checkCorrect(json) {
             var correctKeys = ["id", "name", "S-O", "W-O", "S-T", "W-T"];
             for (i = 0; i < Object.keys(json).length; i++) {
                 for (j = 0; j < 6; j++) {
@@ -35,7 +40,9 @@
             return true;
         }
 
+### function handleFileSelect(files)
 Удаление результатов предыдущей обработки. Проверка на ошибки и уведомление о них, в случае обнаружения. Представление готового результата.
+* _files - загруженный файл из локального хранилища пользователя_
 
         var json;
         function handleFileSelect(files) {
@@ -97,6 +104,7 @@
             }
         }
 
+### function addJson()
 Заполнение ячеек таблицы соответствующей информации из загруженного json файла.
 
        function addJson() {
@@ -130,5 +138,7 @@
                 }
             }
         } 
+
+***
 
 [Ссылка на код](https://github.com/EniLyks/SWOT_from_JSON/blob/master/scripts_index.js)
