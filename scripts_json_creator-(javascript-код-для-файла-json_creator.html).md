@@ -52,4 +52,4 @@
 
 ***
 
-[Полный код](https://github.com/EniLyks/SWOT_from_JSON/blob/master/scripts_json_creator.js)
+[Ссылка на код](https://github.com/EniLyks/SWOT_from_JSON/blob/master/scripts_json_creator.js)
